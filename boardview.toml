@@ -1,0 +1,16 @@
+# Boardview settings for dpetzel/kicad-boardview
+title = "Ubiquiti U7-Pro main board"
+repo = "https://github.com/dpetzel/u7-pro-boardview"
+photo = true
+intro = """An unofficial KiCad reconstruction of the main board of the Ubiquiti UniFi U7 Pro access point: part placement and part
+identification from photos, with some meter readings. The PCB number is <code>11-01272-05</code>, printed on the top silkscreen.
+Only the top side is covered so far, no copper is traced and most nets are not drawn."""
+
+[[board]]
+pcb = "11-01272-05.kicad_pcb"
+id = "11-01272-05"
+
+# Disclaimer shown in the viewer (and on the landing page)
+[notice]
+maker = "Ubiquiti Inc."
+trademark = "Ubiquiti"

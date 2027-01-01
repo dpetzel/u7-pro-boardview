@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "U7-PRO") (type "KiCad") (uri "${KIPRJMOD}/symbols/U7-PRO.kicad_sym") (options "") (descr "U7-Pro custom symbols"))
+)

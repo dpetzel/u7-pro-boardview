@@ -1,0 +1,330 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9da5a3ca-7dd2-4d9b-be26-38b49cc3ab10")
+	(paper "A4")
+	(title_block
+		(title "U7-Pro main board")
+		(rev "11-01272-05")
+		(company "Ubiquiti UniFi U7 Pro (reverse engineered)")
+		(comment 1 "Unofficial reconstruction from photos. Top side only so far.")
+	)
+	(lib_symbols
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(sheet
+		(at 30.48 50.8)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "07397c89-544f-4d1a-87c8-2ce9994da4ec")
+		(property "Sheetname" "Power (PR/PC/PL parts)"
+			(at 30.48 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "11-01272-05_power.kicad_sch"
+			(at 30.48 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "11-01272-05"
+				(path "/9da5a3ca-7dd2-4d9b-be26-38b49cc3ab10"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 81.28)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3ebb883f-7508-4b0f-8e63-01f10cc92ba8")
+		(property "Sheetname" "Top side parts (not traced)"
+			(at 30.48 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "11-01272-05_top-parts.kicad_sch"
+			(at 30.48 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "11-01272-05"
+				(path "/9da5a3ca-7dd2-4d9b-be26-38b49cc3ab10"
+					(page "3")
+				)
+			)
+		)
+	)
+	(symbol (lib_id "Device:LED") (at 101.6 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f1f7309d-93b0-42d9-a996-115741513688")
+		(property "Reference" "D31" (at 104.14 53.34 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "White" (at 104.14 58.42 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "U7-PRO:LED_0603_1608Metric_NoSilk" (at 101.6 55.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 101.6 55.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "White status LED, bottom side, seen through the round hole in the metal shield. Position and rotation are approximate. Cathode end not confirmed." (at 101.6 55.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "6eb6a7a3-c442-4505-a57c-481398e8074d"))
+		(pin "2" (uuid "35056d59-7831-4308-880d-92d7175c19ad"))
+		(instances (project "11-01272-05" (path "/9da5a3ca-7dd2-4d9b-be26-38b49cc3ab10" (reference "D31") (unit 1))))
+	)
+	(symbol (lib_id "Device:LED") (at 101.6 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c2507ee8-4c34-4478-9859-894ce3fa383d")
+		(property "Reference" "D44" (at 104.14 68.58 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Blue" (at 104.14 73.66 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "U7-PRO:LED_0603_1608Metric_NoSilk" (at 101.6 71.12 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 101.6 71.12 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Blue status LED, bottom side, seen through the round hole in the metal shield. Position and rotation are approximate. Cathode end not confirmed." (at 101.6 71.12 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "7f98c31c-b798-40ae-84e4-b9e1b546bcc1"))
+		(pin "2" (uuid "3606a2ea-23fd-47d9-b562-1a8c17acffd3"))
+		(instances (project "11-01272-05" (path "/9da5a3ca-7dd2-4d9b-be26-38b49cc3ab10" (reference "D44") (unit 1))))
+	)
+	(sheet_instances (path "/" (page "1")))
+	(embedded_fonts no)
+)
